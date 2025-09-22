@@ -57,7 +57,7 @@ annotateLoci <- function(loci.GR, GenomicFeature.GR)
  for(i in 1:length(chr)){
   loci.list[[chr[i]]]=loci.GR[seqnames(loci.GR)==chr[i]]
  }
- loci.GRL=GenomicRangesList(loci.list)
+ loci.GRL=GRangesList(loci.list)
 
  if(length(chr)==1){
   averageBin=viewMeans(Views(cvg[[chr]],ranges(loci.GRL[[chr]])))
